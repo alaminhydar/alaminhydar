@@ -51,10 +51,6 @@ Independent quantitative research, systematic strategy testing and research infr
 <img src="https://skillicons.dev/icons?i=python,django,dart,flutter,react,nextjs,ts,postgres,redis,docker,git,linux&perline=12" alt="Python, Django, Dart, Flutter, React, Next.js, TypeScript, PostgreSQL, Redis, Docker, Git and Linux" />
 </p>
 
-### Research & writing
-
-Selected collaborative research and technical publications are available through the **[QRD research library](https://quantresearchdesk.com/research)**. I also plan to share engineering notes, implementation decisions and lessons from building production-oriented systems.
-
 ---
 
 <div align="center">
