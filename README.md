@@ -6,7 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=17&duration=3200&pause=1300&color=35BFCB&center=true&vCenter=true&width=720&lines=Building+software+that+works+in+practice;Engineering+research+and+data+systems;Thinking+about+technology%2C+risk+and+strategy" alt="Animated introduction" />
 
-[JEARD Labs](https://jeardlabs.com/) · [Quant Research Desk](https://quantresearchdesk.com/) · [Harmattan Press](https://www.linkedin.com/company/harmattanpress)
 
 </div>
 
