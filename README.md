@@ -1,67 +1,62 @@
-<h1 align="center">Hi, I'm Amin Hydar Ali 👋</h1>
+<div align="center">
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&center=true&vCenter=true&width=650&lines=Software+Engineer;Quantitative+Research;Building+Data-Driven+Systems"
-      alt="Typing SVG"
-    />
-  </a>
-</p>
+# Amin Hydar Ali
 
-<p align="center">
-  Software Engineer working at the intersection of
-  <b>software, quantitative research, data, and decision systems.</b>
-</p>
+**Software Engineer · Founder & CTO, JEARD Labs · Co-founder, Quant Research Desk**
+
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=17&duration=3200&pause=1200&color=35BFCB&center=true&vCenter=true&width=650&lines=Building+reliable+software+systems;Engineering+data+and+research+infrastructure;From+research+to+real-world+implementation" alt="Animated engineering focus" />
+
+[JEARD Labs](https://jeardlabs.com/) · [Quant Research Desk](https://quantresearchdesk.com/) · [Research publications](https://quantresearchdesk.com/research)
+
+</div>
 
 ---
 
-## About Me
+### About
 
-I build reliable, data-driven systems and turn ideas into software that can be
-**tested, deployed, measured, and improved**.
+I build software and data systems with an emphasis on reliability, security, maintainability and measurable results. My work spans backend and full-stack engineering, digital infrastructure and quantitative research tooling.
 
-My current focus is **software engineering and quantitative research**, particularly
-research infrastructure, systematic strategies, backtesting, validation, and
-production-oriented systems.
+### Organizations & work
 
-- 📊 Co-founder of **Quant Research Desk (QRD)**
-- 💻 Building full-stack applications, APIs, and data-driven systems
-- 📈 Developing quantitative research and backtesting infrastructure
-- 🧠 Interested in complex systems, uncertainty, risk, and decision-making
-- 🛰️ Long-term interests include GEOINT, cybersecurity, AI/ML, and defence technology
+<table>
+<tr>
+<td width="50%" valign="top">
 
+**[JEARD Labs](https://jeardlabs.com/)**  
+*Founder & CTO*
 
-## Current Work
+Software engineering, AI/ML, data systems and digital infrastructure. Building useful systems designed to work beyond the prototype.
 
-### 📊 Quant Research Desk
+</td>
+<td width="50%" valign="top">
 
-Building research infrastructure for **systematic and quantitative finance**,
-with emphasis on:
+**[Quant Research Desk](https://quantresearchdesk.com/)**  
+*Co-founder*
 
-- reproducible research
-- backtesting
-- walk-forward and out-of-sample validation
-- statistical robustness
-- research-to-production workflows
+Independent quantitative research, systematic strategy testing and research infrastructure. Emphasis on reproducibility, realistic assumptions and out-of-sample validation.
 
+</td>
+</tr>
+</table>
 
-### ⚙️ Software Engineering
+### Engineering focus
 
-Building full-stack and backend systems using technologies including
-**Django, Flutter, React, PostgreSQL, Redis, and cloud infrastructure**.
+- **Backend & platforms:** APIs, application architecture, databases and deployment
+- **Data & research:** data pipelines, backtesting, validation and reproducible experiments
+- **Applied AI:** integrating useful machine-learning capabilities into software systems
 
+### Technologies
 
-## Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,dart,flutter,react,nextjs,ts,js,postgres,redis,docker,git,github,linux,cloudflare&perline=8" />
+<p>
+<img src="https://skillicons.dev/icons?i=python,django,dart,flutter,react,nextjs,ts,postgres,redis,docker,git,linux&perline=12" alt="Python, Django, Dart, Flutter, React, Next.js, TypeScript, PostgreSQL, Redis, Docker, Git and Linux" />
 </p>
 
+### Research & writing
 
-## Current Focus
+Selected collaborative research and technical publications are available through the **[QRD research library](https://quantresearchdesk.com/research)**. I also plan to share engineering notes, implementation decisions and lessons from building production-oriented systems.
 
-```text
-Software Engineering     ████████████████████
-Quantitative Research    ███████████████░░░░░
-Mathematics & Statistics ███████████░░░░░░░░░
+---
+
+<div align="center">
+<sub>Build carefully. Test assumptions. Ship useful systems.</sub>
+</div>
