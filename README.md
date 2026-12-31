@@ -1,54 +1,67 @@
-<div align="center">
-
 # Amin Hydar Ali
 
-**Software Engineer · Founder & CTO, JEARD Labs · Co-founder, Quant Research Desk**
+I spend most of my time building software, working with data, and exploring applications of AI and quantitative finance.
 
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=17&duration=3200&pause=1300&color=35BFCB&center=true&vCenter=true&width=720&lines=Building+software+that+works+in+practice;Engineering+research+and+data+systems;Thinking+about+technology%2C+risk+and+strategy" alt="Animated introduction" />
-
-
-</div>
+Beyond engineering, I research and analyse geopolitics, defence, international security, and macroeconomics.
 
 ---
-
-### About me
-
-I'm a software engineer interested in how complex systems are built, how they behave under pressure, and why they fail. Most of my hands-on work is in backend and full-stack development, data systems, and research infrastructure. I care about the details that become important once software leaves a development environment: security, performance, reliability, and maintenance.
-
-My interests also extend to quantitative finance, mathematics and statistics, geopolitics, intelligence analysis, cybersecurity, and defence and strategic studies. They're different fields, but they all involve understanding systems, working with uncertainty, and making decisions with imperfect information.
 
 ### What I'm working on
 
 <table>
 <tr>
-<td width="125" align="center" valign="middle"><a href="https://jeardlabs.com/"><img src="assets/jeard-labs.png" alt="JEARD Labs official logo" width="110" /></a></td>
-<td valign="middle"><strong><a href="https://jeardlabs.com/">JEARD Labs</a></strong><br/><em>Founder & CTO</em><br/><br/>Building software products and digital systems, with work spanning backend engineering, web and mobile applications, data infrastructure, and applied AI/ML. Current projects include digital health and other practical software platforms.</td>
+<td width="125" align="center" valign="middle">
+<a href="https://jeardlabs.com/">
+<img src="assets/jeard-labs.png" alt="JEARD Labs" width="110" />
+</a>
+</td>
+<td valign="middle">
+<strong><a href="https://jeardlabs.com/">JEARD Labs</a></strong><br/>
+<em>Founder & CTO</em><br/><br/>
+Software engineering, data infrastructure, digital platforms, and applied AI.
+</td>
 </tr>
 <tr>
-<td width="125" align="center" valign="middle"><a href="https://quantresearchdesk.com/"><img src="assets/quant-research-desk.png" alt="Quant Research Desk official logo" width="110" /></a></td>
-<td valign="middle"><strong><a href="https://quantresearchdesk.com/">Quant Research Desk (QRD)</a></strong><br/><em>Co-founder</em><br/><br/>Working on systematic and quantitative research infrastructure: reproducible experiments, backtesting, out-of-sample testing, statistical validation, and the path from research ideas to usable tools.</td>
+<td width="125" align="center" valign="middle">
+<a href="https://quantresearchdesk.com/">
+<img src="assets/quant-research-desk.png" alt="Quant Research Desk" width="110" />
+</a>
+</td>
+<td valign="middle">
+<strong><a href="https://quantresearchdesk.com/">Quant Research Desk</a></strong><br/>
+<em>Co-founder</em><br/><br/>
+Quantitative research, systematic trading strategies, financial data infrastructure, and research systems.
+</td>
 </tr>
 <tr>
-<td width="125" align="center" valign="middle"><a href="https://www.linkedin.com/company/harmattanpress"><img src="assets/harmattan-press.png" alt="Harmattan Press official logo" width="110" /></a></td>
-<td valign="middle"><strong><a href="https://www.linkedin.com/company/harmattanpress">Harmattan Press</a></strong><br/><br/>Writing and analysis on international affairs, geopolitics, security, intelligence, and the forces shaping political and strategic decisions.</td>
+<td width="125" align="center" valign="middle">
+<a href="https://www.linkedin.com/company/harmattanpress">
+<img src="assets/harmattan-press.png" alt="The Harmattan" width="110" />
+</a>
+</td>
+<td valign="middle">
+<strong><a href="https://www.linkedin.com/company/harmattanpress">The Harmattan</a></strong><br/><br/>
+Research and analysis of geopolitics, defence, intelligence, international security, and macroeconomics.
+</td>
 </tr>
 </table>
 
-### Engineering & research
+### Technical interests
 
-- **Software:** Python, Django, APIs, application architecture, React/Next.js, Flutter, and databases.
-- **Infrastructure:** PostgreSQL, Redis, Docker, Linux, cloud deployment, and maintainable development workflows.
-- **Data & quantitative research:** Data pipelines, strategy research, backtesting, statistical reasoning, and reproducible testing.
-- **Areas I'm exploring:** Applied AI/ML, cybersecurity, GEOINT, defence technology, and complex decision systems.
+- Software engineering and distributed systems
+- Artificial intelligence and machine learning
+- Data engineering and quantitative finance
+- Cybersecurity and intelligence systems
+- GEOINT and defence technology
 
-### Technologies I work with
+### Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django,dart,flutter,react,nextjs,ts,js,postgres,redis,docker,git,github,linux,cloudflare&perline=8" alt="Python, Django, Dart, Flutter, React, Next.js, TypeScript, JavaScript, PostgreSQL, Redis, Docker, Git, GitHub, Linux and Cloudflare" />
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,dart,flutter,react,nextjs,ts,js,postgres,redis,docker,git,github,linux,cloudflare&perline=8" alt="Technologies" />
 </p>
 
 ---
 
 <div align="center">
-<sub>Interested in the engineering, research, and strategic questions behind how systems work.</sub>
+<sub>Intelligence, Engineered.</sub>
 </div>
